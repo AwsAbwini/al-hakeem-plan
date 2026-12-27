@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خطة قنوات البناء الحكيم</title>
+<meta name="claude:search" content="An Arabic, right-to-left marketing plan website for a housing developer, covering Facebook, OpenSooq and WhatsApp: buyer personas by floor, content pillars, Arabic message and listing templates with copy buttons, a week-by-week launch checklist, a seasonal calendar and KPIs. It also has a shared idea pool where the team adds, tags, comments on and tracks marketing ideas, flagging some as needing discussion. Dark ink and teal brand look with Kufi Arabic headings, like a brand playbook or campaign brief.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;600&family=Reem+Kufi:wght@500;700&display=swap">
+<style>
+:root{color-scheme:dark;--ink:#1B1F20;--slate:#2E3436;--line:#3a4244;--teal:#46CFD5;--deep:#1E8F96;--paper:#F4F7F7;--stone:#9AA6A8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--ink);color:var(--paper);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.kufi{font-family:"Reem Kufi","IBM Plex Sans Arabic",sans-serif;font-weight:700;line-height:1.35;margin:0}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.3}
+h2{font-size:clamp(28px,3.6vw,40px)}
+h3{font-size:21px;font-weight:500}
+p{margin:0 0 12px}
+a{color:var(--teal)}
+img{max-width:100%}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.alt{background:var(--slate)}
+.muted{color:var(--stone)}
+.lbl{display:flex;align-items:baseline;gap:12px;color:var(--teal);font-size:15px;font-weight:600;margin-bottom:14px;flex-wrap:wrap}
+.lbl::before{content:"";width:9px;height:12px;border-inline-start:2px solid var(--teal);border-bottom:2px solid var(--teal);flex:none}
+.lbl .en{color:var(--stone);font-weight:400;direction:ltr}
+svg.i{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:miter;stroke-linecap:square;flex:none}
+
+/* header */
+header{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{width:68px;height:68px;overflow:hidden;background:#fff;flex:none}
+.logo img{width:100%;height:100%;object-fit:cover;transform:scale(1.75)}
+header .kufi{font-size:22px}
+header small{display:block;color:var(--teal);font-size:13px;letter-spacing:.06em;direction:ltr;text-align:right}
+nav.scroll{display:flex;gap:6px;overflow-x:auto;margin-top:28px;padding-bottom:4px;border-bottom:1px solid var(--line)}
+nav.scroll a{flex:none;color:var(--paper);text-decoration:none;padding:10px 14px;font-size:15px;border-bottom:2px solid transparent}
+nav.scroll a:hover,nav.scroll a:focus-visible{border-color:var(--teal);color:var(--teal)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:36px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.lead{font-size:18px;color:#d6dedf;max-width:62ch;margin-top:18px}
+.now{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+.now li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;background:var(--slate);padding:12px 14px}
+.now b{color:var(--teal)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;font:600 16px "IBM Plex Sans Arabic",sans-serif;text-decoration:none;border:1.5px solid var(--teal);color:var(--teal);background:transparent;cursor:pointer}
+.btn.fill{background:var(--teal);color:var(--ink);clip-path:polygon(0 0,100% 0,100% 100%,14px 100%,0 62%)}
+.btn:disabled{opacity:.5;cursor:default}
+.btn:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--paper);outline-offset:2px}
+
+/* building */
+.bldg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:18px}
+.sky{grid-column:1;height:30px}
+.fl{grid-column:1;height:66px;background:linear-gradient(270deg,#3c4547,#323a3c);border-right:3px solid #56605f;display:flex;align-items:center;justify-content:space-around;padding:0 6%;border-bottom:2px solid #262c2d;position:relative}
+.fl i{display:block;width:17%;height:56%;background:linear-gradient(180deg,#7fe3e7,#2a9aa1);box-shadow:inset 0 0 0 2px #232a2b}
+.fl i.off{background:linear-gradient(180deg,#46585a,#2c3739)}
+.roof{width:68%;margin-left:auto;height:60px}
+.roof::before{content:"";position:absolute;left:-47%;right:100%;top:6px;height:8px;background:repeating-linear-gradient(90deg,var(--teal) 0 3px,transparent 3px 16px);border-top:2px solid var(--teal)}
+.roof::after{content:"";position:absolute;left:-47%;right:100%;bottom:0;height:18px;border-top:2px solid #7c8a8c;background:repeating-linear-gradient(90deg,#7c8a8c 0 2px,transparent 2px 10px)}
+.grd i:nth-child(2){width:14%;height:80%;align-self:flex-end;background:#232a2b;box-shadow:inset 0 0 0 2px #56605f}
+.garden{grid-column:1;height:44px;position:relative}
+.garden svg{position:absolute;inset:auto 0 0 0;width:100%;height:58px}
+.tag{grid-column:2;align-self:center;border-inline-start:2px solid var(--teal);padding-block:6px;padding-inline-start:14px;position:relative}
+.tag::before{content:"";position:absolute;inset-inline-start:-20px;top:50%;width:18px;border-top:2px dotted var(--teal)}
+.tag b{display:block;font-size:16px}
+.tag span{display:block;font-size:14px;color:var(--stone)}
+.tag q{display:block;font-family:"Reem Kufi",sans-serif;color:var(--teal);font-size:17px;margin-top:2px;quotes:none}
+.offplan{margin-top:14px;font-size:15px;color:var(--stone)}
+
+/* core message band */
+.core{background:var(--teal);color:var(--ink)}
+.core .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center}
+.core .big{font-family:"Reem Kufi",sans-serif;font-size:clamp(30px,4.5vw,50px);font-weight:700;line-height:1.3}
+.core p{margin:0;font-size:17px}
+@media(max-width:700px){.core .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin-top:26px}
+.flow div{background:var(--ink);padding:18px 16px;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 50%,100% 100%,14px 100%,0 50%)}
+.flow div:first-child{clip-path:polygon(14px 0,100% 0,100% 100%,14px 100%,0 50%)}
+.flow svg{color:var(--teal);margin-inline-start:12px}
+.flow b{display:block;margin-top:8px;padding-inline:12px 6px}
+.flow span{display:block;font-size:14px;color:var(--stone);padding-inline:12px 6px}
+@media(max-width:760px){.flow{grid-template-columns:minmax(0,1fr)}.flow div,.flow div:first-child{clip-path:none;border-inline-start:3px solid var(--teal)}}
+.steps{counter-reset:s;list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.steps li{counter-increment:s;padding-inline-start:46px;position:relative}
+.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:32px;height:32px;display:grid;place-items:center;border:2px solid var(--teal);color:var(--teal);font-family:"Reem Kufi",sans-serif}
+
+/* channels */
+.ch-head{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start;margin-bottom:26px}
+.ch-head .ico{width:64px;height:64px;display:grid;place-items:center;background:var(--teal);color:var(--ink)}
+.ch-head .ico svg{width:34px;height:34px}
+.ch-head p{max-width:70ch;margin:10px 0 0;color:#d6dedf}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(18px,3vw,36px)}
+.cols h3{margin-bottom:12px;color:var(--teal)}
+ul.plain,ol.plain{margin:0;padding-inline-start:22px}
+.plain li{margin-bottom:6px}
+.check{list-style:none;padding:0;margin:0;display:grid;gap:2px}
+.check label{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;align-items:start;padding:9px 0;cursor:pointer;border-bottom:1px solid var(--line)}
+.check input{appearance:none;width:22px;height:22px;border:2px solid var(--teal);margin:4px 0 0;cursor:pointer;display:grid;place-items:center}
+.check input:checked{background:var(--teal)}
+.check input:checked::after{content:"";width:6px;height:11px;border:solid var(--ink);border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.check input:checked+span{color:var(--stone);text-decoration:line-through}
+
+.tpl{background:var(--ink);border:1px solid var(--line);margin-bottom:14px}
+.alt .tpl{background:#252b2c}
+.tpl header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-block:8px;padding-inline:14px 8px;border-bottom:1px solid var(--line);flex-wrap:nowrap}
+.tpl header b{font-size:15px}
+.tpl .txt{padding:14px;font-size:17px;line-height:1.85;white-space:pre-line}
+.copy{min-height:36px;padding:0 14px;font:600 14px "IBM Plex Sans Arabic",sans-serif;background:transparent;color:var(--teal);border:1.5px solid var(--teal);cursor:pointer;flex:none}
+.copy.ok{background:var(--teal);color:var(--ink)}
+.note{font-size:14px;color:var(--stone);margin-top:8px}
+
+.labels{display:flex;flex-wrap:wrap;gap:8px}
+.labels span{padding:6px 12px;border:1.5px solid var(--line);font-size:15px}
+.labels span:nth-child(-n+3){border-color:var(--deep)}
+.labels span:nth-child(5),.labels span:nth-child(6){border-color:var(--teal);color:var(--teal)}
+
+.seq{list-style:none;margin:0;padding:0}
+.seq li{display:grid;grid-template-columns:78px minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.seq b{color:var(--teal);font-family:"Reem Kufi",sans-serif;font-weight:500}
+
+/* pillars */
+.pil{display:grid;gap:12px;margin-top:6px}
+.pil .row{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:16px;align-items:center}
+.pil .bar{height:34px;background:var(--line);position:relative}
+.pil .bar i{position:absolute;inset-block:0;inset-inline-start:0;background:var(--teal);display:flex;align-items:center;justify-content:flex-end;padding-inline-end:8px;font-style:normal;font-weight:600;color:var(--ink);font-size:14px}
+.pil small{grid-column:2;color:var(--stone);font-size:14px;margin-top:-6px}
+@media(max-width:600px){.pil .row{grid-template-columns:minmax(0,1fr)}.pil small{grid-column:1}}
+
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.week div{background:var(--ink);padding:12px 10px;min-height:130px}
+.week b{display:block;color:var(--teal);font-size:15px}
+.week span{font-size:14px}
+.week div.soft{background:transparent;border:1px dashed var(--line)}
+@media(max-width:760px){.week{grid-template-columns:minmax(0,1fr)}.week div{min-height:0;display:grid;grid-template-columns:90px minmax(0,1fr)}}
+
+/* plan weeks */
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px}
+.wk{background:var(--ink);padding:18px}
+.wk .d{color:var(--teal);font-size:14px;font-weight:600}
+.wk h3{margin:4px 0 10px;font-size:19px}
+.wk.cur{outline:2px solid var(--teal)}
+.wk .prog{height:4px;background:var(--line);margin-bottom:6px}
+.wk .prog i{display:block;height:100%;background:var(--teal);width:0}
+
+/* timeline */
+.tl{margin-top:20px}
+.tl .months{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:14px;font-size:13px;color:var(--stone)}
+.tl .months div:last-child{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));line-height:1.3}
+.tl .r{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:14px;padding:8px 0;border-top:1px solid var(--line);align-items:center}
+.tl .r b{font-size:15px}
+.tl .track{position:relative;height:26px;background:repeating-linear-gradient(270deg,transparent 0 calc(100%/9 - 1px),var(--line) calc(100%/9 - 1px) calc(100%/9))}
+.tl .track i{position:absolute;top:3px;bottom:3px;background:var(--deep);min-width:8px}
+.tl .track i.hot{background:var(--teal)}
+.tl .track em{position:absolute;top:0;bottom:0;width:2px;background:var(--paper)}
+.tl .r span{grid-column:2;font-size:14px;color:var(--stone)}
+@media(max-width:600px){.tl .months,.tl .r{grid-template-columns:minmax(0,1fr)}.tl .months div:first-child{display:none}.tl .r span{grid-column:1}}
+
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:4px}
+.kpi div{background:var(--slate);padding:18px}
+.kpi b{display:block;font-family:"Reem Kufi",sans-serif;font-weight:500;font-size:19px;color:var(--teal);margin-bottom:6px}
+.kpi span{font-size:14px;color:var(--stone)}
+
+/* idea pool */
+.pool{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:start}
+@media(max-width:860px){.pool{grid-template-columns:minmax(0,1fr)}}
+form.add{background:var(--ink);padding:20px;display:grid;gap:12px}
+.auth{display:grid;gap:10px;background:var(--ink);padding:16px 20px;margin-bottom:4px;font-size:15px;color:#d6dedf}
+.auth .btn{justify-self:start}
+form.add :disabled{opacity:.55;cursor:not-allowed}
+form.add label{display:grid;gap:4px;font-size:14px;color:var(--stone)}
+textarea,select,input[type=text],input[type=search]{font:16px "IBM Plex Sans Arabic",sans-serif;background:var(--slate);color:var(--paper);border:1.5px solid var(--line);padding:10px 12px;min-height:44px;width:100%}
+textarea{min-height:110px;resize:vertical}
+textarea:focus,select:focus,input:focus{border-color:var(--teal);outline:none}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.chips button{min-height:40px;padding:0 14px;background:transparent;color:var(--paper);border:1.5px solid var(--line);font:15px "IBM Plex Sans Arabic",sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:var(--ink);font-weight:600}
+.tools{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;margin-bottom:12px}
+@media(max-width:600px){.tools{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.tools input{grid-column:1/-1}}
+.idea .meta span.fmt{border-color:var(--teal);color:var(--teal);font-weight:600}
+#ideas{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.idea{background:var(--ink);padding:14px 16px;display:grid;gap:8px;border-inline-start:3px solid var(--deep)}
+.idea.planned{border-color:var(--teal)}
+.idea.done{border-color:var(--line);opacity:.75}
+.idea.discuss{border-color:var(--paper)}
+.flag{background:var(--paper);color:var(--ink);padding:1px 8px;font-weight:600}
+.idea .tog{min-height:40px;padding:0 12px;background:transparent;border:1.5px solid var(--deep);color:var(--teal);cursor:pointer;font:600 14px "IBM Plex Sans Arabic",sans-serif}
+.idea .tog[aria-expanded=true]{background:var(--deep);color:var(--paper)}
+.cm{border-top:1px solid var(--line);padding-top:10px;display:grid;gap:10px}
+.cm ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.cm li{background:var(--slate);padding:8px 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:start}
+.cm li b{font-size:14px;color:var(--teal)}
+.cm li small{color:var(--stone);font-size:13px;font-weight:400;margin-inline-start:6px}
+.cm li p{grid-column:1;font-size:15px}
+.cm li .cdel{grid-row:1/3;grid-column:2;min-height:36px;padding:0 10px;background:transparent;border:1px solid var(--line);color:var(--stone);cursor:pointer;font:13px "IBM Plex Sans Arabic",sans-serif}
+.cm li .cdel.sure{border-color:#e07a6a;color:#ffb3a7}
+.cm li.none{display:block;background:transparent;color:var(--stone);font-size:14px;padding:0}
+.cmf{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.idea p{margin:0;white-space:pre-line;overflow-wrap:anywhere}
+.idea .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:var(--stone)}
+.idea .meta span{border:1px solid var(--line);padding:2px 8px}
+.idea .act{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.idea select{width:auto;min-height:40px;padding:6px 10px;font-size:15px}
+.idea .del{min-height:40px;padding:0 12px;background:transparent;border:1.5px solid var(--line);color:var(--stone);cursor:pointer;font:14px "IBM Plex Sans Arabic",sans-serif}
+.idea .del.sure{border-color:#e07a6a;color:#ffb3a7}
+#status{font-size:14px;color:var(--stone);min-height:22px}
+.empty{padding:30px 20px;border:1px dashed var(--line);text-align:center;color:var(--stone)}
+
+.open{columns:2 320px;column-gap:36px}
+.open li{break-inside:avoid}
+
+footer{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.seal{width:104px;height:104px;border-radius:50%;overflow:hidden;flex:none}
+.seal img{width:100%;height:100%;object-fit:cover;transform:scale(2.02)}
+
+@media(prefers-reduced-motion:no-preference){.btn,.copy,.chips button{transition:background .15s,color .15s}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M21 9.5v5h-4l-8 5.5v-16l8 5.5z M5.5 8.5l-2.5-2 M5.5 15.5l-2.5 2 M5 12H2"/></symbol>
+  <symbol id="i-os" viewBox="0 0 24 24"><path d="M13.5 3.5a7 7 0 1 0 0 14a7 7 0 0 0 0-14z M8.5 15.5 3 21"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M21 4H3v12h11l5 4.5V16h2z M17 9H7 M17 12h-6"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M2.5 11.5 12 4l9.5 7.5 M5 10v10.5h14V10 M10 20.5v-6h4v6"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><path d="M18 3.5H9l-4 4v13h13z M15 12H8 M15 16H8 M15 8h-3"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 1 3.5 10.9V17h-7v-3.1A6 6 0 0 1 12 3z M9 20.5h6"/></symbol>
+</svg>
+
+<section class="band">
+  <div class="wrap">
+    <header>
+      <div class="logo"><img src="logo.jpg" alt="شعار البناء الحكيم للإسكان"></div>
+      <div><div class="kufi">البناء الحكيم للإسكان</div><small>AL-HAKEEM HOUSING</small></div>
+    </header>
+    <nav class="scroll" aria-label="أقسام الصفحة">
+      <a href="#flow">كيف تعمل القنوات</a><a href="#whatsapp">واتساب</a><a href="#facebook">فيسبوك</a><a href="#opensooq">السوق المفتوح</a><a href="#weeks">أول 7 أسابيع</a><a href="#calendar">التقويم</a><a href="#ideas-pool">بنك الأفكار</a><a href="#kpis">المؤشرات</a><a href="#open">للتأكيد</a>
+    </nav>
+
+    <div class="hero">
+      <div>
+        <div class="lbl">خطة التسويق على فيسبوك والسوق المفتوح وواتساب</div>
+        <h1>أثبِت جودة البناء، ثم أوصِل كل عميل إلى واتساب</h1>
+        <p class="lead">تبيع «البناء الحكيم» شققاً بمساحة 170–200 م² في الجبيهة وأبو نصير بسعر أعلى من المتوسط. المشتري هنا لا يبحث عن الأرخص، بل يخاف من التشققات وتسريب المياه والتأخر في التسليم. لذلك يُثبت كل منشور وإعلان ورسالة حقيقة واحدة: لا توجد شكوى واحدة على البناء أو التشطيب من أي مشترٍ منذ أكثر من 5 سنوات. ثم ينقل المحادثة إلى واتساب، حيث يتم البيع.</p>
+        <ul class="now">
+          <li><svg class="i" style="color:var(--teal)"><use href="#i-wa"/></svg><span><b>هذا الأسبوع:</b> جهّز واتساب للأعمال وجدول العملاء، فكل القنوات توصل إليه.</span></li>
+          <li><svg class="i" style="color:var(--teal)"><use href="#i-home"/></svg><span><b>كانون الثاني:</b> صوّر الملّاك السابقين والموقع، وانشر الإعلانات على السوق المفتوح.</span></li>
+          <li><svg class="i" style="color:var(--teal)"><use href="#i-fb"/></svg><span><b>من بداية شباط:</b> إعلانات فيسبوك لكل طابق، في الأردن والخليج.</span></li>
+        </ul>
+        <div class="btns"><a class="btn fill" href="#weeks">ابدأ بالأسبوع الأول</a><a class="btn" href="#ideas-pool">أضف فكرة</a></div>
+      </div>
+
+      <div>
+        <div class="bldg" role="img" aria-label="مبنى من خمسة طوابق، وبجانب كل طابق المشتري المناسب له">
+          <div class="sky"></div><div></div>
+          <div class="fl roof" style="grid-row:2"><i></i><i></i><i class="off"></i></div>
+          <div class="tag" style="grid-row:2"><b>روف مع ترس</b><span>أبو خالد وأم عمر</span><q>«سهراتك على ترسك الخاص»</q></div>
+          <div class="fl" style="grid-row:3"><i></i><i class="off"></i><i></i><i></i></div>
+          <div class="fl" style="grid-row:4"><i class="off"></i><i></i><i></i><i class="off"></i></div>
+          <div class="fl" style="grid-row:5"><i></i><i></i><i class="off"></i><i></i></div>
+          <div class="tag" style="grid-row:3/6"><b>الطوابق المتوسطة</b><span>أبو خالد (المغترب في الخليج)، د. لينا وأحمد</span><q>«مبني ليدوم، ومشطّب لآخر تفصيلة»</q></div>
+          <div class="fl grd" style="grid-row:6"><i></i><i></i><i></i></div>
+          <div class="tag" style="grid-row:6/8"><b>الطابق الأرضي مع حديقة</b><span>أم عمر (عائلة تنتقل لبيت أكبر)</span><q>«حديقتك الخاصة في الجبيهة»</q></div>
+          <div class="garden" style="grid-row:7">
+            <svg viewBox="0 0 300 58" preserveAspectRatio="none" aria-hidden="true">
+              <rect x="0" y="44" width="300" height="14" fill="#2f4a3a"/>
+              <rect x="0" y="44" width="300" height="3" fill="#4f8a63"/>
+              <rect x="40" y="26" width="5" height="20" fill="#3a2f27"/><ellipse cx="42" cy="22" rx="22" ry="18" fill="#3f7d5c"/><ellipse cx="36" cy="17" rx="11" ry="9" fill="#5a9c74"/>
+              <rect x="236" y="30" width="5" height="16" fill="#3a2f27"/><ellipse cx="238" cy="26" rx="18" ry="15" fill="#3f7d5c"/><ellipse cx="233" cy="22" rx="9" ry="7" fill="#5a9c74"/>
+              <path d="M110 46 h80" stroke="#7c8a8c" stroke-width="2"/>
+              <path d="M100 44 v-10 M110 44 v-10 M120 44 v-10 M180 44 v-10 M190 44 v-10 M200 44 v-10 M96 36 h28 M176 36 h28" stroke="#7c8a8c" stroke-width="2" fill="none"/>
+            </svg>
+          </div>
+        </div>
+        <p class="offplan">الشقق على المخطط عند الإطلاق تُعرض على المستثمرين الموثوقين بمعاينة خاصة واتصالات شخصية من المالك، بدون إعلانات عامة.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band core">
+  <div class="wrap">
+    <div class="big">بيت ما رح تضطر تصلّح فيه شي</div>
+    <p><b>الرسالة الأساسية (مسودة).</b> لا ننشر أي ادعاء بدون شيء على الكاميرا يثبته: الملّاك السابقون والمهندس والموقع هم الدليل.</p>
+  </div>
+</section>
+
+<section class="band alt" id="flow">
+  <div class="wrap">
+    <div class="lbl">كيف تعمل القنوات الثلاث معاً</div>
+    <h2>لكل قناة مهمة واحدة، وكلها تنتهي على واتساب</h2>
+    <div class="flow">
+      <div><svg class="i"><use href="#i-fb"/></svg><b>فيسبوك</b><span>الوصول لمن هم فوق الأربعين في الأردن والخليج، وبناء الثقة</span></div>
+      <div><svg class="i"><use href="#i-os"/></svg><b>السوق المفتوح</b><span>الوصول لمن يبحث فعلاً عن شقة</span></div>
+      <div><svg class="i"><use href="#i-wa"/></svg><b>واتساب</b><span>تأهيل العميل، إرسال الفيديوهات، والمتابعة</span></div>
+      <div><svg class="i"><use href="#i-home"/></svg><b>زيارة أو جولة مباشرة</b><span>الشقة النموذجية في عمّان، أو مكالمة فيديو للمغتربين</span></div>
+      <div><svg class="i"><use href="#i-key"/></svg><b>الحجز</b><span>ثم العقد، ثم التسليم</span></div>
+    </div>
+    <ol class="steps">
+      <li>إعلان أو منشور أو إعلان مبوّب يجلب رسالة واتساب أو نموذج تواصل.</li>
+      <li>الرد خلال ساعة في أوقات الدوام، من ابن المالك أو موظف مبيعات واحد مسؤول.</li>
+      <li>تأهيل العميل: الميزانية، المساحة، الطابق، التوقيت، كاش أو تمويل بنكي، داخل الأردن أو خارجه.</li>
+      <li>إرسال فيديو الطابق المناسب والبروشور، وعرض زيارة للموقع أو جولة فيديو مباشرة.</li>
+      <li>زيارة، ثم حجز، ثم عقد.</li>
+      <li>تسجيل كل عميل في جدول واحد: المصدر، الفئة، المرحلة، الخطوة التالية.</li>
+    </ol>
+    <p class="note">الرد البطيء أو غير المهني يهدم صورة الفخامة، لذلك سرعة الرد هي أهم عادة في المبيعات.</p>
+  </div>
+</section>
+
+<section class="band" id="whatsapp">
+  <div class="wrap">
+    <div class="ch-head"><div class="ico"><svg class="i"><use href="#i-wa"/></svg></div>
+      <div><div class="lbl">القناة الأولى · حيث يتم البيع</div><h2>ابدأ بواتساب للأعمال، لأن كل العملاء ينتهون عنده</h2>
+      <p>جهّزه قبل أي إعلان. استخدم رقماً خاصاً بالمشروع، وليس رقماً شخصياً. الرسائل الصوتية مناسبة جداً لهذه الفئة: رسالة صوتية قصيرة ومهذبة تبدو شخصية لمشترٍ بين 40 و60 سنة.</p></div></div>
+    <div class="cols">
+      <div>
+        <h3>التجهيز</h3>
+        <ul class="check">
+          <li><label><input type="checkbox" id="wa1"><span>تطبيق واتساب للأعمال على رقم مخصص</span></label></li>
+          <li><label><input type="checkbox" id="wa2"><span>الملف التعريفي: الشعار، الاسم بالعربي والإنجليزي، موقع المكتب على الخريطة، ساعات الدوام، ورابط الموقع الإلكتروني</span></label></li>
+          <li><label><input type="checkbox" id="wa3"><span>الكتالوج: منتج لكل نوع طابق، بصور حقيقية والمساحة والمخطط والتوفر</span></label></li>
+          <li><label><input type="checkbox" id="wa4"><span>رسالة الترحيب ورسالة الغياب (النماذج بجانبها)</span></label></li>
+          <li><label><input type="checkbox" id="wa5"><span>الردود السريعة: ‎/زيارة ‎/جولة ‎/تمويل ‎/سعر ‎/جودة</span></label></li>
+          <li><label><input type="checkbox" id="wa6"><span>تصنيف لكل مرحلة (في الأسفل)</span></label></li>
+          <li><label><input type="checkbox" id="wa7"><span>جدول العملاء مشترك مع كل من يرد على الرسائل</span></label></li>
+        </ul>
+        <h3 style="margin-top:28px">التصنيفات: واحد لكل مرحلة</h3>
+        <div class="labels"><span>جديد</span><span>مؤهَّل</span><span>زيارة أو جولة محجوزة</span><span>تفاوض</span><span>محجوز</span><span>مُباع</span><span>ليس الآن، يُتابَع لاحقاً</span></div>
+
+        <h3 style="margin-top:28px">إيقاع المتابعة</h3>
+        <ul class="seq">
+          <li><b>اليوم 0</b><span>أرسل فيديو الطابق والبروشور والمخطط، واقترح زيارة أو جولة مباشرة.</span></li>
+          <li><b>اليوم 2</b><span>تأكّد أن كل شيء وصل، واسأل إن كان لديه أسئلة.</span></li>
+          <li><b>اليوم 7</b><span>أرسل دليلاً واحداً: فيديو لمالك سابق أو مقطع «من داخل الجدران».</span></li>
+          <li><b>اليوم 14</b><span>أرسل خبراً: تقدّم العمل، يوم مفتوح، أو شقة حُجزت في طابقه.</span></li>
+          <li><b>شهرياً</b><span>تحديث خفيف بدون ضغط. المغتربون يقررون خلال أشهر، وغالباً حول الصيف والعيد.</span></li>
+        </ul>
+
+        <h3 style="margin-top:28px">الحالة والرسائل الجماعية</h3>
+        <ul class="plain">
+          <li>انشر 1–3 حالات يومياً: اليوم في الموقع، تفصيلة تشطيب، مقطع لمالك سابق، والتوفر الحقيقي.</li>
+          <li>الرسائل الجماعية تصل فقط لمن حفظ رقمك، فاطلب من كل عميل أن يحفظه.</li>
+          <li>رسالة جماعية واحدة أسبوعياً كحد أقصى، للمراحل المهمة ودعوات الأيام المفتوحة. أكثر من ذلك يبدو إزعاجاً وقد يؤدي لحظر الرقم.</li>
+          <li>المستثمرون يتلقون رسائل شخصية من المالك، وليس رسائل جماعية.</li>
+        </ul>
+      </div>
+      <div id="wa-tpl"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="facebook">
+  <div class="wrap">
+    <div class="ch-head"><div class="ico"><svg class="i"><use href="#i-fb"/></svg></div>
+      <div><div class="lbl">القناة الثانية · الوصول والثقة</div><h2>فيسبوك يصل لمن هم فوق الأربعين في عمّان والخليج، طابقاً بطابق</h2>
+      <p>الصفحة تثبت أن الشركة موثوقة، والإعلانات ترسل الناس مباشرة إلى واتساب. اجعل كل إعلان عن طابق واحد وليس عن المبنى كله، لأن كل طابق يناسب مشترياً مختلفاً.</p></div></div>
+
+    <div class="cols">
+      <div>
+        <h3>تجهيز الصفحة</h3>
+        <ul class="check">
+          <li><label><input type="checkbox" id="fb1"><span>الزر الرئيسي: «إرسال رسالة واتساب»</span></label></li>
+          <li><label><input type="checkbox" id="fb2"><span>صورة الغلاف: صورة حقيقية لمبنى منجز، وليست تصميماً ثلاثي الأبعاد</span></label></li>
+          <li><label><input type="checkbox" id="fb3"><span>قسم «حول»: منذ 2019، 5–6 مشاريع منجزة، الجبيهة وأبو نصير، تمويل بنكي</span></label></li>
+          <li><label><input type="checkbox" id="fb4"><span>ألبوم صور لكل مشروع منجز</span></label></li>
+          <li><label><input type="checkbox" id="fb5"><span>ربط الصفحة وإنستغرام وواتساب في Meta Business Suite</span></label></li>
+          <li><label><input type="checkbox" id="fb6"><span>رد تلقائي أول في ماسنجر يوجّه إلى واتساب</span></label></li>
+        </ul>
+      </div>
+      <div>
+        <h3>الإعلانات</h3>
+        <ul class="plain">
+          <li><b>جمهوران:</b> عمّان من عمر 40 إلى 55، والأردنيون في السعودية والإمارات وقطر والكويت. استخدم استهداف المغتربين «عاش في الأردن» من ميتا إذا كان متاحاً.</li>
+          <li><b>الأشكال:</b> إعلانات «انقر لإرسال رسالة واتساب» ونماذج العملاء المحتملين. جرّب الاثنين أسبوعين، ثم احتفظ بالأقل تكلفة لكل عميل مؤهَّل.</li>
+          <li><b>المحتوى:</b> فيديوهات من 15 إلى 30 ثانية بوجه حقيقي، مع ترجمة عربية على الشاشة، وترجمة إنجليزية للمغتربين.</li>
+          <li><b>الميزانية:</b> بانتظار التأكيد. تجربة بحوالي 10–20 ديناراً يومياً تكفي للمقارنة بين الإعلانات.</li>
+          <li><b>إعادة الاستهداف:</b> لمن شاهد نصف فيديو أو راسل الصفحة.</li>
+          <li><b>وقت النشر:</b> من 8 إلى 11 مساءً. السعودية والكويت وقطر على نفس توقيت الأردن، والإمارات متقدمة ساعة.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="margin:40px 0 14px;color:var(--teal)">محاور المحتوى: الأولوية للإثبات، 4–5 منشورات أسبوعياً مع ستوري يومي</h3>
+    <div class="pil" id="pillars"></div>
+
+    <h3 style="margin:40px 0 14px;color:var(--teal)">الإيقاع الأسبوعي</h3>
+    <div class="week" id="week"></div>
+
+    <h3 style="margin:40px 0 14px;color:var(--teal)">نصوص جاهزة لكل طابق</h3>
+    <div class="cols" id="fb-tpl"></div>
+    <p class="note">لأفكار منشورات أكثر، اختر «فيسبوك» في <a href="#ideas-pool">بنك الأفكار</a>.</p>
+  </div>
+</section>
+
+<section class="band" id="opensooq">
+  <div class="wrap">
+    <div class="ch-head"><div class="ico"><svg class="i"><use href="#i-os"/></svg></div>
+      <div><div class="lbl">القناة الثالثة · من يبحث فعلاً</div><h2>على السوق المفتوح، تفوّق بالإثبات والصور، لا بالسعر</h2>
+      <p>زوار السوق المفتوح يبحثون ويقارنون. إعلانك سيظهر بجانب إعلانات أرخص، لذلك يجب أن توضح أول سطوره لماذا سعره أعلى: سجل الإنجاز، وماركات التشطيب، والتمويل البنكي.</p></div></div>
+    <div class="cols">
+      <div>
+        <h3>التجهيز والعادات</h3>
+        <ul class="check">
+          <li><label><input type="checkbox" id="os1"><span>حساب أعمال باسم البناء الحكيم، مع الشعار وموقع المكتب ورقم واتساب</span></label></li>
+          <li><label><input type="checkbox" id="os2"><span>إعلان لكل نوع طابق (أرضي مع حديقة، متوسط، روف)، منفصل للجبيهة وأبو نصير</span></label></li>
+          <li><label><input type="checkbox" id="os3"><span>10–15 صورة حقيقية لكل إعلان، بالترتيب أدناه</span></label></li>
+          <li><label><input type="checkbox" id="os4"><span>سعر «ابتداءً من … دينار» عند تأكيده، فالإعلانات بدون سعر تحصل عادةً على اتصالات أقل</span></label></li>
+          <li><label><input type="checkbox" id="os5"><span>تحديث الإعلانات كل 2–3 أيام لتبقى في أعلى النتائج</span></label></li>
+          <li><label><input type="checkbox" id="os6"><span>ترويج مدفوع لأفضل إعلان أو إعلانين فقط، ومراجعته بعد أسبوعين في جدول العملاء</span></label></li>
+          <li><label><input type="checkbox" id="os7"><span>الرد على المكالمات والمحادثات بسرعة، ثم نقل المحادثة إلى واتساب</span></label></li>
+        </ul>
+        <h3 style="margin-top:28px">ترتيب الصور</h3>
+        <ol class="plain">
+          <li>أقوى صورة حقيقية: صالون مضيء، أو الواجهة في النهار</li>
+          <li>المخطط مع الأبعاد</li>
+          <li>تشطيب المطبخ والحمام عن قرب، مع ظهور الماركات</li>
+          <li>الحديقة أو الترس، إن وُجد</li>
+          <li>الإطلالة من النوافذ</li>
+          <li>مدخل المبنى والمصعد والموقف</li>
+          <li>مشروع سابق منجز، لإثبات سجل الإنجاز</li>
+        </ol>
+      </div>
+      <div id="os-tpl"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="weeks">
+  <div class="wrap">
+    <div class="lbl">خطة الإطلاق أسبوعاً بأسبوع</div>
+    <h2>سبعة أسابيع من التجهيز إلى الإعلانات، وتنتهي قبل رمضان مباشرة</h2>
+    <p class="muted" style="margin-top:10px">الأسابيع من الأحد إلى السبت. الأسبوع الحالي محاط بإطار. العلامات التي تضعها تُحفظ في هذا المتصفح فقط.</p>
+    <div class="weeks" id="weekplan" style="margin-top:22px"></div>
+  </div>
+</section>
+
+<section class="band" id="calendar">
+  <div class="wrap">
+    <div class="lbl">التقويم، من كانون الأول 2026 إلى آب 2027</div>
+    <h2>ابنِ الإثبات حتى الربيع، وبِع للمغتربين في الصيف</h2>
+    <p class="muted" style="margin-top:10px">مواعيد رمضان والعيدين تقريبية وتعتمد على رؤية الهلال. الخط الأبيض يشير إلى اليوم.</p>
+    <div class="tl" id="tl"></div>
+  </div>
+</section>
+
+<section class="band alt" id="ideas-pool">
+  <div class="wrap">
+    <div class="ch-head"><div class="ico"><svg class="i"><use href="#i-bulb"/></svg></div>
+      <div><div class="lbl">بنك الأفكار</div><h2>اجمعوا الأفكار هنا، ثم انقلوا الأفضل إلى الخطة</h2>
+      <p>كل الفريق يرى نفس الأفكار، والإضافة والتعليق بعد تسجيل الدخول بحساب Google. صنّف كل فكرة حسب القناة والمحور، وعلّق عليها، وحدّث حالتها: «يحتاج نقاش» للأفكار التي تُطرح في الاجتماع القادم، ثم مخطط لها أو منفّذة.</p></div></div>
+    <div class="pool">
+      <div>
+      <div class="auth" id="auth"></div>
+      <form class="add" id="addf">
+        <label>الفكرة<textarea id="i-text" placeholder="مثال: تصوير المهندس وهو يفتح جداراً في مبنى من 2019 ليُظهر أن العزل ما زال جافاً" required></textarea></label>
+        <div class="two">
+          <label>القناة<select id="i-ch"></select></label>
+          <label>الشكل<select id="i-fmt"></select></label>
+        </div>
+        <div class="two">
+          <label>المحور<select id="i-pil"></select></label>
+          <label>موجّهة إلى<select id="i-who"></select></label>
+        </div>
+        <label>اسمك<input type="text" id="i-by" placeholder="اختياري" autocomplete="name"></label>
+        <button class="btn fill" type="submit" id="i-add">أضف إلى بنك الأفكار</button>
+        <div id="status" role="status"></div>
+      </form>
+      </div>
+      <div>
+        <div class="tools"><input type="search" id="i-q" placeholder="ابحث في الأفكار" aria-label="ابحث في الأفكار"><select id="i-fm" aria-label="الشكل"><option value="">كل الأشكال</option><option value="reel">ريل</option><option value="post">منشور</option><option value="live">بث مباشر</option><option value="story">ستوري</option></select><select id="i-st" aria-label="المرحلة"><option value="">كل المراحل</option><option value="new">جديدة</option><option value="discuss">يحتاج نقاش</option><option value="planned">مخطط لها</option><option value="done">منفّذة</option></select></div>
+        <div class="chips" id="chips"></div>
+        <ul id="ideas"><li class="empty">جارٍ تحميل بنك الأفكار…</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="kpis">
+  <div class="wrap">
+    <div class="lbl">ما الذي نقيسه</div>
+    <h2>احسب المبيعات والزيارات أولاً، والإعجابات أخيراً</h2>
+    <div class="kpi" id="kpi" style="margin-top:22px"></div>
+    <h3 style="margin:40px 0 14px;color:var(--teal)">الروتين اليومي، حوالي ساعة</h3>
+    <ul class="check" id="daily"></ul>
+    <button class="btn" type="button" id="dreset" style="margin-top:14px">مسح علامات اليوم</button>
+  </div>
+</section>
+
+<section class="band alt" id="open">
+  <div class="wrap">
+    <div class="lbl">بنود للتأكيد مع المالك</div>
+    <h2>أكّدوا هذه البنود قبل أول إعلان</h2>
+    <ul class="check open" style="margin-top:22px">
+      <li><label><input type="checkbox" id="q1"><span>هل يمكن ذكر سجل 2006–2019 (حوالي 15 مشروعاً مع الشريك السابق) علناً؟ راجعوا اتفاقية الانفصال أولاً.</span></label></li>
+      <li><label><input type="checkbox" id="q2"><span>البنوك الشريكة، والدفعة الأولى والمدة المعتادة، لنكتب «ابتداءً من … دينار شهرياً»</span></label></li>
+      <li><label><input type="checkbox" id="q3"><span>نطاق الأسعار والشقق المتوفرة في كل طابق من المشروع الحالي</span></label></li>
+      <li><label><input type="checkbox" id="q4"><span>أي الملّاك السابقين يوافقون على شهادة بالفيديو</span></label></li>
+      <li><label><input type="checkbox" id="q5"><span>كفالة مكتوبة على التشطيب: أقوى دعم لادعاء «لا شكاوى»</span></label></li>
+      <li><label><input type="checkbox" id="q6"><span>ميزانية الإعلانات الشهرية، بما فيها ترويج السوق المفتوح</span></label></li>
+      <li><label><input type="checkbox" id="q7"><span>من يرد على العملاء غير ابن المالك، وفي أي ساعات</span></label></li>
+      <li><label><input type="checkbox" id="q8"><span>مكافأة إحالة للملّاك السابقين الذين يجلبون مشترياً</span></label></li>
+      <li><label><input type="checkbox" id="q9"><span>موقع مشروع 140–160 م² وجدوله الزمني وموعد إطلاقه</span></label></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <footer>
+      <div class="seal"><img src="seal.jpg" alt="الختم الخطي للبناء الحكيم"></div>
+      <div><div class="kufi" style="font-size:22px">البناء الحكيم للإسكان</div><p class="muted" style="margin:4px 0 0">خطة التسويق على فيسبوك والسوق المفتوح وواتساب، مبنية على خطة كانون الأول 2026 وفئات المشترين.</p></div>
+    </footer>
+  </div>
+</section>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MON = ['كانون الثاني','شباط','آذار','نيسان','أيار','حزيران','تموز','آب','أيلول','تشرين الأول','تشرين الثاني','كانون الأول'];
+const fmt = d => `${d.getDate()} ${MON[d.getMonth()]}`;
+
+/* ---------- templates ---------- */
+const tpl = (title, text) => `<div class="tpl"><header><b>${title}</b><button class="copy" type="button">نسخ</button></header><div class="txt">${text}</div></div>`;
+const wa = [
+ ['رسالة الترحيب (أول رسالة)', 'أهلاً وسهلاً بكم في البناء الحكيم للإسكان.\nشكراً لتواصلكم. خبّرونا شو المساحة والطابق اللي بتدوّروا عليه، وإذا إنتو بالأردن أو برّا، وبنرد عليكم بأقرب وقت.'],
+ ['رسالة الغياب', 'شكراً لرسالتكم. دوامنا من …… إلى ……، وأول ما نبدأ الدوام بنرد عليكم إن شاء الله.'],
+ ['‎/زيارة', 'بنتشرف بزيارتكم للموقع والشقة النموذجية.\nبيناسبكم يوم …… الساعة ……؟\nموقعنا على الخريطة: ……'],
+ ['‎/جولة (للمغتربين)', 'إذا إنتو برّا الأردن، منقدر نعمل جولة مباشرة بالفيديو على واتساب داخل الشقة، وبتشوفوا التشطيب بالتفصيل.\nشو الوقت المناسب إلكم؟'],
+ ['‎/تمويل', 'متوفر تمويل بنكي عن طريق …… .\nبتحبوا نبعتلكم مثال على الدفعة الأولى والقسط الشهري حسب الشقة اللي بتهمكم؟'],
+ ['‎/سعر', 'الأسعار بتختلف حسب الطابق والمساحة.\nخبّرونا أي طابق بيهمكم (أرضي مع حديقة، طوابق متوسطة، أو روف مع ترس) وبنبعتلكم السعر والمخطط وفيديو للشقة.'],
+ ['‎/جودة', 'خلال آخر خمس سنوات ما وصلتنا ولا شكوى على البناء أو التشطيب من أي مالك.\nهذا فيديو لأصحاب شقق من مشاريعنا السابقة بيحكوا عن تجربتهم: ……']
+];
+const fb = [
+ ['الطابق الأرضي مع حديقة · أم عمر', 'حديقتك الخاصة في الجبيهة.\nشقة أرضية مع حديقة خاصة، مدخل سهل، ومكان آمن يلعب فيه الأولاد.\nتعالوا شوفوا التشطيب بعيونكم في الشقة النموذجية.\nللاستفسار والحجز راسلونا على واتساب 👇'],
+ ['الطوابق المتوسطة · أبو خالد، د. لينا وأحمد', 'مبني ليدوم، ومشطّب لآخر تفصيلة.\nمن سنة 2019 لليوم ما وصلتنا ولا شكوى على البناء أو التشطيب من أي مالك.\nشوف بنفسك: فيديو من داخل الجدران، والمهندس بيشرح كل خطوة.'],
+ ['روف مع ترس · أبو خالد وأم عمر', 'سهراتك على ترسك الخاص.\nروف بترس واسع لاستقبال العيلة والضيوف، بإطلالة مفتوحة وتشطيب ما رح تضطر تصلّح فيه شي.'],
+ ['جمهور الخليج · أبو خالد', 'بيتك في عمّان وإنت بالغربة.\nفيديو أسبوعي من الموقع، جولة مباشرة بالفيديو على واتساب، وكل خطوة بالبيع والتسجيل واضحة.\nتمويل بنكي متوفر.']
+];
+const os = [
+ ['عنوان إعلان، طابق أرضي', 'شقة أرضية للبيع 185 م² مع حديقة خاصة – الجبيهة – تشطيب سوبر ديلوكس – تمويل بنكي'],
+ ['عنوان إعلان، روف', 'روف للبيع 190 م² مع ترس واسع – أبو نصير – من مطوّر بلا شكاوى منذ 2019'],
+ ['وصف الإعلان', 'السعر: ابتداءً من …… د.أ\nالمساحة: …… م² | الطابق: …… | …… غرف نوم | …… حمامات\n\nليش البناء الحكيم؟\n• 5–6 مشاريع منجزة منذ 2019، ولا شكوى على البناء أو التشطيب\n• عزل حراري ومائي، وتشطيب بماركات: ……\n• مصعد، موقف خاص، مخزن\n\nالموقع: قريب من …… (مدارس، مسجد، شوارع رئيسية)\nالدفع: كاش أو تمويل بنكي | البيع على المخطط وخلال البناء وبعد التسليم\n\nللتواصل واتساب: ……']
+];
+$('wa-tpl').innerHTML = '<h3>رسائل جاهزة للنسخ</h3>' + wa.map(t => tpl(...t)).join('') + '<p class="note">املأ الفراغات …… قبل حفظها كردود سريعة.</p>';
+$('fb-tpl').innerHTML = fb.map(t => `<div>${tpl(...t)}</div>`).join('');
+$('os-tpl').innerHTML = '<h3>نماذج الإعلانات</h3>' + os.map(t => tpl(...t)).join('') + '<p class="note">المساحات في العناوين أمثلة فقط، استخدم أرقام كل شقة الحقيقية.</p>';
+
+document.addEventListener('click', async e => {
+  const b = e.target.closest('.copy'); if (!b) return;
+  const box = b.closest('.tpl').querySelector('.txt');
+  try { await navigator.clipboard.writeText(box.innerText); b.textContent = 'تم النسخ'; b.classList.add('ok'); }
+  catch { const r = document.createRange(); r.selectNodeContents(box); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'تم التحديد، اضغط Ctrl+C'; }
+  setTimeout(() => { b.textContent = 'نسخ'; b.classList.remove('ok'); }, 1800);
+});
+
+/* ---------- pillars, week ---------- */
+const pillars = [
+ ['يتحدث الملّاك', 25, 'فيديو 60 ثانية مع مشترٍ سابق في بيته، وزيارات «بعد كذا سنة» لمشاريع قديمة', 'الجميع'],
+ ['من داخل الجدران', 25, 'العزل الحراري والمائي، وماركات التمديدات الصحية والكهربائية، والمهندس يشرح تفصيلة واحدة في كل فيديو', 'أبو خالد، د. لينا وأحمد'],
+ ['تقدّم العمل', 20, 'ريل أسبوعي، تصوير بالدرون، وستوري «هذا الأسبوع في الموقع»', 'أبو خالد'],
+ ['الحياة هناك', 20, 'جولات في الشقة النموذجية، الحديقة والترس، والحي: المدارس والمساجد والمحلات والطرق', 'أم عمر'],
+ ['كيف تشتري', 10, 'خطط الدفع، خطوات التمويل البنكي، تسجيل سند الملكية، والأسئلة الشائعة', 'الجميع']
+];
+$('pillars').innerHTML = pillars.map(([n, p, ex, who]) => `<div class="row"><b>${n}</b><div class="bar"><i style="width:${p * 3.2}%">${p}%</i></div><small>${ex}. الفئة الأساسية: ${who}.</small></div>`).join('');
+
+const week = [
+ ['السبت', 'ريل تقدّم العمل المصوّر خلال الأسبوع'],
+ ['الأحد', 'من داخل الجدران: المهندس يشرح تفصيلة واحدة'],
+ ['الاثنين', 'ستوري فقط: الموقع وتفاصيل التشطيب'],
+ ['الثلاثاء', 'الحياة هناك: الشقة النموذجية أو الحي'],
+ ['الأربعاء', 'يتحدث الملّاك: شهادة أو زيارة لمشروع قديم'],
+ ['الخميس', 'كيف تشتري كل أسبوعين، وإلا منشور إثبات إضافي'],
+ ['الجمعة', 'منشور هادئ بدون بيع: تحية الجمعة أو المبنى عند الغروب', 1]
+];
+$('week').innerHTML = week.map(([d, t, s]) => `<div class="${s ? 'soft' : ''}"><b>${d}</b><span>${t}</span></div>`).join('');
+
+/* ---------- saved ticks ---------- */
+const KEY = 'hakeem-plan-v1';
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY)) || {}; } catch {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch {} };
+
+const weeks = [
+ ['2026-12-20', 'هذا الأسبوع: واتساب أولاً', ['احصل على رقم مخصص لواتساب للأعمال', 'الملف التعريفي والكتالوج ورسالة الترحيب والغياب والردود السريعة', 'تصنيفات المراحل وجدول العملاء', 'أرسل البنود المطلوب تأكيدها (أسفل الصفحة) إلى المالك']],
+ ['2026-12-27', 'الصفحات والموافقات', ['صفحة فيسبوك: زر واتساب، صورة الغلاف، قسم «حول»، عنوان المكتب', 'ربط الصفحة وإنستغرام وواتساب في Meta Business Suite', 'اسأل أي الملّاك السابقين يوافقون على التصوير', 'قائمة بالمستثمرين السابقين للمعاينة الخاصة']],
+ ['2027-01-03', 'صوّر الإثبات', ['تصوير الموقع الحالي بالكاميرا والدرون', 'تصوير الشقة النموذجية، أو أكثر شقة مكتملة', 'تصوير أول شهادتين من الملّاك في بيوتهم', 'نشر سجل المشاريع: ألبوم لكل مشروع منذ 2019']],
+ ['2027-01-10', 'الظهور حيث يبحث المشترون', ['حساب أعمال على السوق المفتوح وإعلان لكل نوع طابق', 'ملف Google Business للمكتب مع الصور', 'تصوير شهادتين إضافيتين', 'أول فيديو «من داخل الجدران» مع المهندس']],
+ ['2027-01-17', 'ابدأ النشر', ['15 منشوراً جاهزاً للنشر', 'النشر 4–5 مرات أسبوعياً حسب الإيقاع الأسبوعي', 'حالة واتساب وستوري يومياً', 'تحديث إعلانات السوق المفتوح كل 2–3 أيام']],
+ ['2027-01-24', 'جهّز الإعلانات', ['إعلان لكل طابق: أرضي، متوسط، روف', 'جمهوران: عمّان 40–55، والأردنيون في الخليج', 'نسختان للمقارنة: «انقر لإرسال رسالة واتساب» ونموذج العملاء المحتملين', 'جهّز منشورات رمضان وخطة اليوم المفتوح في العيد']],
+ ['2027-01-31', 'الإطلاق', ['الإعلانات تعمل في الأردن والخليج', 'يبدأ ريل الموقع الأسبوعي، كل سبت', 'أول مراجعة أسبوعية: العملاء حسب المصدر والطابق، وسرعة الرد', 'تحديد ميزانية إعلانات رمضان']]
+];
+const pd = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+const today = new Date(); today.setHours(0, 0, 0, 0);
+$('weekplan').innerHTML = weeks.map(([s, t, items], w) => {
+  const a = pd(s), b = new Date(a); b.setDate(a.getDate() + 6);
+  const cur = today >= a && today <= b;
+  return `<div class="wk${cur ? ' cur' : ''}"><div class="prog"><i></i></div><div class="d">الأسبوع ${w + 1} · ${fmt(a)} – ${fmt(b)}${cur ? ' · هذا الأسبوع' : ''}</div><h3>${t}</h3><ul class="check">${items.map((it, j) => `<li><label><input type="checkbox" id="w${w}-${j}"><span>${it}</span></label></li>`).join('')}</ul></div>`;
+}).join('');
+
+const daily = ['الرد على كل رسائل واتساب وفيسبوك والسوق المفتوح خلال ساعة في أوقات الدوام', 'نشر 1–3 حالات واتساب وستوري', 'نشر منشور اليوم حسب الإيقاع الأسبوعي', 'إرسال المتابعات المستحقة', 'تحديث جدول العملاء: المصدر، الفئة، المرحلة، الخطوة التالية', 'تحديث إعلانات السوق المفتوح، كل 2–3 أيام'];
+$('daily').innerHTML = daily.map((d, i) => `<li><label><input type="checkbox" id="d${i}"><span>${d}</span></label></li>`).join('');
+const dayKey = `${today.getFullYear()}-${today.getMonth() + 1}-${today.getDate()}`;
+if (state._day !== dayKey) { daily.forEach((_, i) => delete state['d' + i]); state._day = dayKey; save(); }
+
+const boxes = [...document.querySelectorAll('.check input[type=checkbox]')];
+const prog = () => document.querySelectorAll('.wk').forEach(wk => { const c = wk.querySelectorAll('input'), n = [...c].filter(x => x.checked).length; wk.querySelector('.prog i').style.width = (100 * n / c.length) + '%'; });
+const apply = () => { boxes.forEach(b => b.checked = !!state[b.id]); prog(); };
+apply();
+document.addEventListener('change', e => { const b = e.target; if (b.type === 'checkbox' && b.id) { state[b.id] = b.checked; save(); prog(); } });
+$('dreset').addEventListener('click', () => { daily.forEach((_, i) => state['d' + i] = false); save(); apply(); });
+
+/* ---------- timeline (right to left) ---------- */
+const T0 = pd('2026-12-01'), T1 = pd('2027-09-01'), span = T1 - T0;
+const pct = d => Math.max(0, Math.min(100, 100 * (pd(d) - T0) / span));
+const months = ['كانون الأول', 'كانون الثاني', 'شباط', 'آذار', 'نيسان', 'أيار', 'حزيران', 'تموز', 'آب'];
+const tl = [
+ ['التأسيس', '2026-12-20', '2027-01-31', 'الصفحات، واتساب، جدول العملاء، شهادات الملّاك، تصوير الموقع، سجل المشاريع'],
+ ['أول الإعلانات', '2027-02-01', '2027-02-07', 'إعلانات لكل طابق في الأردن والخليج، ويبدأ ريل الموقع الأسبوعي'],
+ ['رمضان (تقريباً)', '2027-02-08', '2027-03-09', 'النشر مساءً بعد الإفطار، مواضيع العائلة والثقة، وإعلانات بيع مباشر أقل', 1],
+ ['عيد الفطر (تقريباً)', '2027-03-10', '2027-03-13', 'أيام مفتوحة في الشقة النموذجية للعائلات والمغتربين في إجازة', 1],
+ ['عيد الأم', '2027-03-21', '2027-03-21', 'منشور الطابق الأرضي مع الحديقة للعائلات'],
+ ['التحضير للصيف', '2027-04-01', '2027-05-31', 'جولات فيديو للمشترين عن بُعد، وحجز زيارات الصيف مسبقاً'],
+ ['عيد الأضحى (تقريباً)', '2027-05-15', '2027-05-18', 'حملة وزيارات', 1],
+ ['حملة المغتربين الكبرى', '2027-06-01', '2027-08-31', 'أكبر ميزانية إعلانات في الخليج، زيارات محجوزة مسبقاً، وجولات مباشرة على واتساب', 1]
+];
+const now = 100 * (today - T0) / span;
+$('tl').innerHTML = `<div class="months"><div></div><div>${months.map(m => `<span>${m}</span>`).join('')}</div></div>` +
+  tl.map(([n, a, b, t, h]) => { const l = pct(a), w = Math.max(pct(b) - l, 0.8); return `<div class="r"><b>${n}</b><div class="track"><i class="${h ? 'hot' : ''}" style="right:${l}%;width:${w}%"></i>${now >= 0 && now <= 100 ? `<em style="right:${now}%"></em>` : ''}</div><span>${t}</span></div>`; }).join('');
+
+/* ---------- KPIs ---------- */
+const kpi = [['الشقق المحجوزة والمباعة', 'النتيجة الحقيقية · شهرياً'], ['الزيارات والجولات المباشرة المحجوزة', 'أفضل مؤشر مبكر على البيع · أسبوعياً'], ['العملاء المؤهَّلون حسب الفئة والمصدر', 'يوضح أي الإعلانات والقنوات تنجح · أسبوعياً'], ['تكلفة العميل المؤهَّل', 'تضبط مصاريف الإعلانات · أسبوعياً'], ['سرعة الرد على العملاء الجدد', 'تحمي تجربة الفخامة · أسبوعياً'], ['الإحالات من الملّاك السابقين', 'دليل على أن السمعة تعمل · شهرياً'], ['الوصول والتفاعل على الريلز', 'للوعي بالعلامة، مؤشر ثانوي · شهرياً']];
+$('kpi').innerHTML = kpi.map(([a, b]) => `<div><b>${a}</b><span>${b}</span></div>`).join('');
+
+/* ---------- idea pool ---------- */
+const CHL = { Facebook: 'فيسبوك', OpenSooq: 'السوق المفتوح', WhatsApp: 'واتساب', Instagram: 'إنستغرام', 'All channels': 'كل القنوات', Offline: 'على أرض الواقع' };
+const PILL = { 'Owners speak': 'يتحدث الملّاك', 'Behind the walls': 'من داخل الجدران', 'Site progress': 'تقدّم العمل', 'Living there': 'الحياة هناك', 'How to buy': 'كيف تشتري', Seasonal: 'مواسم ومناسبات', Other: 'أخرى' };
+const WHOL = { Everyone: 'الجميع', 'Abu Khaled (Gulf)': 'أبو خالد (المغترب)', 'Um Omar (family)': 'أم عمر (العائلة)', 'Dr. Lina and Ahmad': 'د. لينا وأحمد', Investors: 'المستثمرون' };
+const STL = { new: 'جديدة', discuss: 'يحتاج نقاش', planned: 'مخطط لها', done: 'منفّذة' };
+const FMT = { reel: 'ريل', post: 'منشور', live: 'بث مباشر', story: 'ستوري' };
+const opts = m => Object.entries(m).map(([v, l]) => `<option value="${esc(v)}">${l}</option>`).join('');
+$('i-ch').innerHTML = opts(CHL); $('i-fmt').innerHTML = opts(FMT); $('i-pil').innerHTML = opts(PILL); $('i-who').innerHTML = opts(WHOL);
+const lab = (m, v) => m[v] || v;
+
+let filt = 'All', ideas = [], comments = [], db = null, readOnly = true, pending = false, loaded = false, user = null;
+const openC = new Set(), drafts = {};
+const myName = () => $('i-by').value.trim();
+const byIdea = () => { const m = {}; comments.forEach(c => (m[c.idea] = m[c.idea] || []).push(c)); return m; };
+$('chips').innerHTML = [['All', 'الكل'], ...Object.entries(CHL)].map(([v, l]) => `<button type="button" data-c="${esc(v)}" aria-pressed="${v === filt}">${l}</button>`).join('');
+$('chips').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; filt = b.dataset.c; $('chips').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); render(); });
+$('i-q').addEventListener('input', render);
+$('i-st').addEventListener('change', render);
+$('i-fm').addEventListener('change', render);
+try { $('i-by').value = localStorage.getItem('hakeem-by') || ''; } catch {}
+
+function render() {
+  const q = $('i-q').value.trim().toLowerCase(), st = $('i-st').value, fm = $('i-fm').value;
+  const list = ideas.filter(i => (filt === 'All' || i.ch === filt) && (!st || (i.st || 'new') === st) && (!fm || i.fmt === fm) && (!q || [i.text, lab(PILL, i.pil), lab(WHOL, i.who), lab(CHL, i.ch), FMT[i.fmt], i.by].join(' ').toLowerCase().includes(q)));
+  const ul = $('ideas');
+  if (!ideas.length) {
+    ul.innerHTML = `<li class="empty">${!db ? 'بنك الأفكار غير متصل بقاعدة البيانات بعد.' : loaded ? 'بنك الأفكار فارغ. أضف أول فكرة.' : 'جارٍ تحميل بنك الأفكار…'}${db && loaded && !readOnly ? '<br><br><button type="button" class="btn" id="imp">استيراد الأفكار والتعليقات من صفحة Claude</button>' : ''}</li>`;
+    return;
+  }
+  if (!list.length) { ul.innerHTML = '<li class="empty">لا توجد أفكار تطابق هذا الاختيار.</li>'; return; }
+  const cm = byIdea();
+  ul.innerHTML = list.map(i => {
+    const s = STL[i.st] ? i.st : 'new', d = i.t ? fmt(new Date(i.t)) : '', cs = cm[i.id] || [], open = openC.has(i.id);
+    const thread = open ? `<div class="cm"><ul>${cs.map(c => `<li data-cid="${esc(c.id)}"><b>${esc(c.by || 'بدون اسم')}<small>${c.t ? esc(fmt(new Date(c.t))) : ''}</small></b><p dir="auto">${esc(c.text)}</p>${readOnly ? '' : '<button type="button" class="cdel" data-act="cdel">حذف</button>'}</li>`).join('') || '<li class="none">لا توجد تعليقات بعد.</li>'}</ul>${readOnly ? '' : `<form class="cmf" data-act="cadd"><input type="text" id="c-${esc(i.id)}" placeholder="اكتب تعليقاً" aria-label="تعليق على الفكرة" value="${esc(drafts[i.id] || '')}"><button class="btn" type="submit">إرسال</button></form>`}</div>` : '';
+    return `<li class="idea ${s}" data-id="${esc(i.id)}"><p dir="auto">${esc(i.text)}</p>
+      <div class="meta">${s === 'discuss' ? '<span class="flag">يحتاج نقاش</span>' : ''}${FMT[i.fmt] ? `<span class="fmt">${FMT[i.fmt]}</span>` : ''}<span>${esc(lab(CHL, i.ch))}</span><span>${esc(lab(PILL, i.pil))}</span><span>${esc(lab(WHOL, i.who))}</span>${i.by ? `· أضافها ${esc(i.by)}` : ''}${d ? ` · ${esc(d)}` : ''}</div>
+      <div class="act">${readOnly ? '' : `<select aria-label="المرحلة" data-act="st">${Object.entries(STL).map(([o, l]) => `<option value="${o}"${o === s ? ' selected' : ''}>${l}</option>`).join('')}</select><select aria-label="الشكل" data-act="fmt">${FMT[i.fmt] ? '' : '<option value="" selected>الشكل؟</option>'}${Object.entries(FMT).map(([o, l]) => `<option value="${o}"${o === i.fmt ? ' selected' : ''}>${l}</option>`).join('')}</select>`}<button type="button" class="tog" data-act="tog" aria-expanded="${open}">التعليقات (${cs.length})</button>${readOnly ? '' : '<button type="button" class="del" data-act="del">حذف</button>'}</div>${thread}</li>`;
+  }).join('');
+}
+const live = () => { if (document.activeElement?.closest?.('#ideas input, #ideas select')) { pending = true; return; } render(); };
+$('ideas').addEventListener('focusout', () => setTimeout(() => { if (pending && !document.activeElement?.closest?.('#ideas input, #ideas select')) { pending = false; render(); } }, 0));
+$('ideas').addEventListener('input', e => { const f = e.target.closest('.cmf'); if (f) drafts[f.closest('.idea').dataset.id] = e.target.value; });
+$('ideas').addEventListener('submit', async e => {
+  e.preventDefault();
+  const f = e.target.closest('.cmf'); if (!f || !db) return;
+  const id = f.closest('.idea').dataset.id, inp = f.querySelector('input'), text = inp.value.trim();
+  if (!text) return;
+  const btn = f.querySelector('button'); btn.disabled = true;
+  try {
+    await db.collection('comments').add({ idea: id, text, by: myName(), t: Date.now() });
+    drafts[id] = ''; render(); $('c-' + id)?.focus();
+  } catch (err) { btn.disabled = false; say(err?.code === 'permission-denied' ? 'حسابك غير مسموح له بالتعليق. اطلب من المسؤول إضافة بريدك إلى قائمة الفريق.' : 'تعذّر حفظ التعليق. حاول مرة أخرى.'); }
+});
+const say = t => $('status').textContent = t;
+
+$('ideas').addEventListener('change', async e => {
+  const act = e.target.dataset.act;
+  if (!(act === 'st' || act === 'fmt') || !db || !e.target.value) return;
+  const id = e.target.closest('.idea').dataset.id;
+  try { await db.doc('ideas/' + id).update({ [act]: e.target.value }); } catch { say('تعذّر حفظ التغيير.'); }
+});
+const twoTap = b => { if (b.classList.contains('sure')) return true; b.classList.add('sure'); b.textContent = 'اضغط مرة أخرى للحذف'; setTimeout(() => { b.classList.remove('sure'); b.textContent = 'حذف'; }, 3000); return false; };
+$('ideas').addEventListener('click', async e => {
+  const t = e.target.closest('[data-act=tog]');
+  if (t) { const id = t.closest('.idea').dataset.id; openC.has(id) ? openC.delete(id) : openC.add(id); render(); $('c-' + id)?.focus(); return; }
+  const c = e.target.closest('[data-act=cdel]');
+  if (c && db) { if (!twoTap(c)) return; try { await db.doc('comments/' + c.closest('li').dataset.cid).delete(); } catch { say('تعذّر حذف التعليق.'); } return; }
+  const b = e.target.closest('[data-act=del]'); if (!b || !db) return;
+  if (!twoTap(b)) return;
+  const id = b.closest('.idea').dataset.id;
+  try {
+    await db.doc('ideas/' + id).delete();
+    for (const cm of byIdea()[id] || []) await db.doc('comments/' + cm.id).delete().catch(() => {});
+  } catch { say('تعذّر حذف الفكرة.'); }
+});
+
+const snap = { draft: '' };
+try { $('i-text').value = sessionStorage.getItem('hakeem-draft') || ''; } catch {}
+$('i-text').addEventListener('input', () => { snap.draft = $('i-text').value; try { sessionStorage.setItem('hakeem-draft', snap.draft); } catch {} });
+const DENIED = 'permission-denied';
+
+$('addf').addEventListener('submit', async e => {
+  e.preventDefault();
+  const text = $('i-text').value.trim(); if (!text) return;
+  if (!db) { say('بنك الأفكار المشترك غير متاح، لذلك لم تُحفظ الفكرة.'); return; }
+  const by = $('i-by').value.trim();
+  try { localStorage.setItem('hakeem-by', by); } catch {}
+  $('i-add').disabled = true; say('جارٍ الحفظ…');
+  try {
+    await db.collection('ideas').add({ text, ch: $('i-ch').value, fmt: $('i-fmt').value, pil: $('i-pil').value, who: $('i-who').value, by, st: 'new', t: Date.now() });
+    $('i-text').value = ''; snap.draft = ''; try { sessionStorage.removeItem('hakeem-draft'); } catch {} say('أُضيفت الفكرة إلى البنك.');
+  } catch (err) {
+    if (err?.code === DENIED) say('حسابك غير مسموح له بالتعديل. اطلب من المسؤول إضافة بريدك إلى قائمة الفريق.');
+    else say('تعذّر الحفظ. حاول مرة أخرى بعد قليل.');
+  } finally { $('i-add').disabled = false; }
+});
+
+/* ---------- Firebase: database and Google sign-in ---------- */
+const setAuthUI = () => {
+  const a = $('auth');
+  if (!db) { a.innerHTML = '<span>بنك الأفكار غير متصل بعد: أضيفوا إعدادات Firebase في الملف firebase-config.js.</span>'; return; }
+  if (user) {
+    a.innerHTML = `<span>مسجّل الدخول باسم <b>${esc(user.displayName || user.email)}</b></span><button type="button" class="btn" id="out">تسجيل الخروج</button>`;
+    if (!$('i-by').value) $('i-by').value = user.displayName || '';
+  } else {
+    a.innerHTML = '<span>يمكن للجميع قراءة الأفكار. لإضافة فكرة أو تعليق، سجّلوا الدخول بحساب Google المسموح له.</span><button type="button" class="btn fill" id="in">تسجيل الدخول بحساب Google</button>';
+  }
+  $('addf').querySelectorAll('textarea,select,input,button').forEach(x => x.disabled = !user);
+};
+$('auth').addEventListener('click', async e => {
+  if (e.target.id === 'in') { try { await firebase.auth().signInWithPopup(new firebase.auth.GoogleAuthProvider()); } catch (err) { if (err?.code !== 'auth/popup-closed-by-user') say('تعذّر تسجيل الدخول: ' + (err?.message || '')); } }
+  if (e.target.id === 'out') firebase.auth().signOut();
+});
+
+$('ideas').addEventListener('click', async e => {
+  if (e.target.id !== 'imp' || !db) return;
+  e.target.disabled = true; e.target.textContent = 'جارٍ الاستيراد…';
+  try {
+    const data = await (await fetch('seed-data.json')).json();
+    const batch = db.batch();
+    data.ideas.forEach(({ id, ...d }) => batch.set(db.collection('ideas').doc(id), d));
+    data.comments.forEach(({ id, ...d }) => batch.set(db.collection('comments').doc(id), d));
+    await batch.commit();
+    say(`تم استيراد ${data.ideas.length} فكرة و${data.comments.length} تعليقاً.`);
+  } catch (err) {
+    e.target.disabled = false; e.target.textContent = 'استيراد الأفكار والتعليقات من صفحة Claude';
+    say(err?.code === DENIED ? 'حسابك غير مسموح له بالاستيراد.' : 'تعذّر الاستيراد. حاول مرة أخرى.');
+  }
+});
+
+(() => {
+  const cfg = window.FIREBASE_CONFIG;
+  if (!window.firebase || !cfg || !cfg.apiKey || cfg.apiKey.startsWith('PASTE')) { setAuthUI(); render(); return; }
+  firebase.initializeApp(cfg);
+  db = firebase.firestore();
+  firebase.auth().onAuthStateChanged(u => { user = u; readOnly = !u; setAuthUI(); render(); });
+  setAuthUI();
+  const timer = setTimeout(() => { if (!loaded) $('ideas').innerHTML = '<li class="empty">لا يمكن الوصول إلى بنك الأفكار حالياً. تأكّدوا من الاتصال بالإنترنت.</li>'; }, 10000);
+  db.collection('ideas').orderBy('t', 'desc').onSnapshot(s => {
+    ideas = s.docs.map(d => ({ id: d.id, ...d.data() }));
+    if (!s.metadata.fromCache) { loaded = true; clearTimeout(timer); }
+    live();
+  }, () => { clearTimeout(timer); $('ideas').innerHTML = '<li class="empty">بنك الأفكار غير متاح الآن. تأكّدوا من قواعد Firestore.</li>'; });
+  db.collection('comments').orderBy('t', 'asc').onSnapshot(s => {
+    comments = s.docs.map(d => ({ id: d.id, ...d.data() }));
+    live();
+  }, () => say('التعليقات غير متاحة الآن.'));
+})();
+}
+</script>
+</body>
+</html>
