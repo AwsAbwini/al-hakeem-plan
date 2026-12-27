@@ -691,9 +691,9 @@ $('ideas').addEventListener('submit', async e => {
   if (!text) return;
   const btn = f.querySelector('button'); btn.disabled = true;
   try {
-    await db.collection('comments').add({ idea: id, text, by: myName(), t: Date.now() });
+    await db.collection('comments').add({ idea: id, text, by: myName(), uid: user.uid, t: Date.now() });
     drafts[id] = ''; render(); $('c-' + id)?.focus();
-  } catch (err) { btn.disabled = false; say(err?.code === 'permission-denied' ? 'حسابك غير مسموح له بالتعليق. اطلب من المسؤول إضافة بريدك إلى قائمة الفريق.' : 'تعذّر حفظ التعليق. حاول مرة أخرى.'); }
+  } catch (err) { btn.disabled = false; say(err?.code === 'permission-denied' ? 'سجّل الدخول بحساب Google لتتمكن من التعليق.' : 'تعذّر حفظ التعليق. حاول مرة أخرى.'); }
 });
 const say = t => $('status').textContent = t;
 
@@ -708,14 +708,15 @@ $('ideas').addEventListener('click', async e => {
   const t = e.target.closest('[data-act=tog]');
   if (t) { const id = t.closest('.idea').dataset.id; openC.has(id) ? openC.delete(id) : openC.add(id); render(); $('c-' + id)?.focus(); return; }
   const c = e.target.closest('[data-act=cdel]');
-  if (c && db) { if (!twoTap(c)) return; try { await db.doc('comments/' + c.closest('li').dataset.cid).delete(); } catch { say('تعذّر حذف التعليق.'); } return; }
+  if (c && db) { if (!twoTap(c)) return; try { await db.doc('comments/' + c.closest('li').dataset.cid).delete(); } catch (err) { say(err?.code === 'permission-denied' ? 'يمكن فقط لكاتب التعليق أو المسؤول حذفه.' : 'تعذّر حذف التعليق.'); } return; }
   const b = e.target.closest('[data-act=del]'); if (!b || !db) return;
   if (!twoTap(b)) return;
   const id = b.closest('.idea').dataset.id;
   try {
+    const cms = byIdea()[id] || [];
     await db.doc('ideas/' + id).delete();
-    for (const cm of byIdea()[id] || []) await db.doc('comments/' + cm.id).delete().catch(() => {});
-  } catch { say('تعذّر حذف الفكرة.'); }
+    for (const cm of cms) await db.doc('comments/' + cm.id).delete().catch(() => {});
+  } catch (err) { say(err?.code === 'permission-denied' ? 'يمكن فقط لصاحب الفكرة أو المسؤول حذفها.' : 'تعذّر حذف الفكرة.'); }
 });
 
 const snap = { draft: '' };
@@ -731,10 +732,10 @@ $('addf').addEventListener('submit', async e => {
   try { localStorage.setItem('hakeem-by', by); } catch {}
   $('i-add').disabled = true; say('جارٍ الحفظ…');
   try {
-    await db.collection('ideas').add({ text, ch: $('i-ch').value, fmt: $('i-fmt').value, pil: $('i-pil').value, who: $('i-who').value, by, st: 'new', t: Date.now() });
+    await db.collection('ideas').add({ text, ch: $('i-ch').value, fmt: $('i-fmt').value, pil: $('i-pil').value, who: $('i-who').value, by, uid: user.uid, st: 'new', t: Date.now() });
     $('i-text').value = ''; snap.draft = ''; try { sessionStorage.removeItem('hakeem-draft'); } catch {} say('أُضيفت الفكرة إلى البنك.');
   } catch (err) {
-    if (err?.code === DENIED) say('حسابك غير مسموح له بالتعديل. اطلب من المسؤول إضافة بريدك إلى قائمة الفريق.');
+    if (err?.code === DENIED) say('سجّل الدخول بحساب Google لتتمكن من إضافة الأفكار.');
     else say('تعذّر الحفظ. حاول مرة أخرى بعد قليل.');
   } finally { $('i-add').disabled = false; }
 });
@@ -747,7 +748,7 @@ const setAuthUI = () => {
     a.innerHTML = `<span>مسجّل الدخول باسم <b>${esc(user.displayName || user.email)}</b></span><button type="button" class="btn" id="out">تسجيل الخروج</button>`;
     if (!$('i-by').value) $('i-by').value = user.displayName || '';
   } else {
-    a.innerHTML = '<span>يمكن للجميع قراءة الأفكار. لإضافة فكرة أو تعليق، سجّلوا الدخول بحساب Google المسموح له.</span><button type="button" class="btn fill" id="in">تسجيل الدخول بحساب Google</button>';
+    a.innerHTML = '<span>يمكن للجميع قراءة الأفكار. لإضافة فكرة أو تعليق، سجّلوا الدخول بأي حساب Google.</span><button type="button" class="btn fill" id="in">تسجيل الدخول بحساب Google</button>';
   }
   $('addf').querySelectorAll('textarea,select,input,button').forEach(x => x.disabled = !user);
 };
@@ -768,7 +769,7 @@ $('ideas').addEventListener('click', async e => {
     say(`تم استيراد ${data.ideas.length} فكرة و${data.comments.length} تعليقاً.`);
   } catch (err) {
     e.target.disabled = false; e.target.textContent = 'استيراد الأفكار والتعليقات من صفحة Claude';
-    say(err?.code === DENIED ? 'حسابك غير مسموح له بالاستيراد.' : 'تعذّر الاستيراد. حاول مرة أخرى.');
+    say(err?.code === DENIED ? 'الاستيراد متاح للمسؤول فقط.' : 'تعذّر الاستيراد. حاول مرة أخرى.');
   }
 });
 

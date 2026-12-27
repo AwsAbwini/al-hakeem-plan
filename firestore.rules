@@ -2,14 +2,21 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
 
-    // The team: put each team member's Google email here, in lowercase.
-    function isTeam() {
+    // Anyone signed in with a Google account can add ideas and comments.
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    // The admin can delete or edit anything and import the starter ideas.
+    // Put your own Google email here, in lowercase.
+    function isAdmin() {
       return request.auth != null
         && request.auth.token.email_verified == true
-        && request.auth.token.email.lower() in [
-          'first.person@gmail.com',
-          'second.person@gmail.com'
-        ];
+        && request.auth.token.email.lower() in ['your.email@gmail.com'];
+    }
+
+    function isOwner() {
+      return request.auth != null && resource.data.get('uid', null) == request.auth.uid;
     }
 
     function okText(max) {
@@ -18,17 +25,33 @@ service cloud.firestore {
         && request.resource.data.text.size() <= max;
     }
 
-    // Anyone with the link can read; only the team can add, change or delete.
+    function keepsOwner() {
+      return request.resource.data.get('uid', null) == resource.data.get('uid', null);
+    }
+
     match /ideas/{id} {
       allow read: if true;
-      allow create, update: if isTeam() && okText(3000);
-      allow delete: if isTeam();
+      // New idea: must be signed in and marked with your own account.
+      allow create: if isAdmin()
+        || (signedIn() && okText(3000) && request.resource.data.uid == request.auth.uid);
+      // Anyone signed in can change the status and format; only the owner or admin can change the rest.
+      allow update: if okText(3000) && keepsOwner() && (
+        isAdmin() || isOwner()
+        || (signedIn() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['st', 'fmt']))
+      );
+      // Only the owner or the admin can delete an idea.
+      allow delete: if isAdmin() || isOwner();
     }
 
     match /comments/{id} {
       allow read: if true;
-      allow create, update: if isTeam() && okText(2000) && request.resource.data.idea is string;
-      allow delete: if isTeam();
+      allow create: if isAdmin()
+        || (signedIn() && okText(2000) && request.resource.data.idea is string
+            && request.resource.data.uid == request.auth.uid);
+      allow update: if (isAdmin() || isOwner()) && okText(2000) && keepsOwner();
+      // The comment's writer or the admin can delete it; comments of a deleted idea can be cleaned up.
+      allow delete: if isAdmin() || isOwner()
+        || (signedIn() && !exists(/databases/$(database)/documents/ideas/$(resource.data.idea)));
     }
   }
 }
