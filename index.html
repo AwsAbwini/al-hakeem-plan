@@ -8,19 +8,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;600&family=Reem+Kufi:wght@500;700&display=swap">
 <style>
-:root{color-scheme:dark;--ink:#1B1F20;--slate:#2E3436;--line:#3a4244;--teal:#46CFD5;--deep:#1E8F96;--paper:#F4F7F7;--stone:#9AA6A8}
+:root{color-scheme:dark;--ink:#1B1F20;--card:#252C2E;--slate:#2E3436;--line:#3a4244;--teal:#46CFD5;--deep:#1E8F96;--paper:#F4F7F7;--stone:#9AA6A8}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:var(--ink);color:var(--paper);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--ink);color:#E3E9EA;font:18px/1.9 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,.kufi{font-family:"Reem Kufi","IBM Plex Sans Arabic",sans-serif;font-weight:700;line-height:1.35;margin:0}
 h1{font-size:clamp(34px,5vw,52px);line-height:1.3}
 h2{font-size:clamp(28px,3.6vw,40px)}
 h3{font-size:21px;font-weight:500}
-p{margin:0 0 12px}
+p{margin:0 0 14px}
 a{color:var(--teal)}
 img{max-width:100%}
-.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,84px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1160px;margin:0 auto}
 .alt{background:var(--slate)}
 .muted{color:var(--stone)}
 .lbl{display:flex;align-items:baseline;gap:12px;color:var(--teal);font-size:15px;font-weight:600;margin-bottom:14px;flex-wrap:wrap}
@@ -28,18 +28,31 @@ img{max-width:100%}
 .lbl .en{color:var(--stone);font-weight:400;direction:ltr}
 svg.i{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:miter;stroke-linecap:square;flex:none}
 
-/* header */
-header{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.logo{width:68px;height:68px;overflow:hidden;background:#fff;flex:none}
+/* top bar and pages */
+.top{background:rgba(27,31,32,.97);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px);z-index:10}
+@media(min-width:861px){.top{position:sticky;top:0}}
+.top .wrap{display:flex;align-items:center;gap:8px 28px;flex-wrap:wrap;padding-block:10px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--paper);flex:none}
+.logo{width:46px;height:46px;overflow:hidden;background:#fff;flex:none}
 .logo img{width:100%;height:100%;object-fit:cover;transform:scale(1.75)}
-header .kufi{font-size:22px}
-header small{display:block;color:var(--teal);font-size:13px;letter-spacing:.06em;direction:ltr;text-align:right}
-nav.scroll{display:flex;gap:6px;overflow-x:auto;margin-top:28px;padding-bottom:4px;border-bottom:1px solid var(--line)}
-nav.scroll a{flex:none;color:var(--paper);text-decoration:none;padding:10px 14px;font-size:15px;border-bottom:2px solid transparent}
-nav.scroll a:hover,nav.scroll a:focus-visible{border-color:var(--teal);color:var(--teal)}
+.brand .kufi{font-size:19px}
+.brand small{display:block;color:var(--teal);font-size:12px;letter-spacing:.06em;direction:ltr;text-align:right;line-height:1.2}
+nav.pages{display:flex;gap:2px;flex-wrap:wrap;flex:1}
+nav.pages a{flex:none;color:#cfd8d9;text-decoration:none;padding:7px 12px;font-size:15px;line-height:1.6}
+nav.pages a:hover{color:var(--teal)}
+nav.pages a[aria-current=page]{background:var(--teal);color:var(--ink);font-weight:600}
+nav.pages a:focus-visible,.pager a:focus-visible{outline:2px solid var(--paper);outline-offset:2px}
+@media(max-width:860px){nav.pages{flex-basis:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}}
+.pager{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;border-top:1px solid var(--line);padding-top:28px}
+.pager a{display:block;padding:14px 18px;border:1.5px solid var(--line);text-decoration:none;color:var(--paper)}
+.pager a:hover{border-color:var(--teal)}
+.pager small{display:block;color:var(--stone);font-size:14px}
+.pager b{font-family:"Reem Kufi",sans-serif;font-weight:500;color:var(--teal);font-size:20px}
+.pager .next{grid-column:2;text-align:left}
+.pagerband{padding-block:0 clamp(32px,5vw,56px)}
 
 /* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:36px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
 .lead{font-size:18px;color:#d6dedf;max-width:62ch;margin-top:18px}
 .now{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
@@ -79,40 +92,39 @@ nav.scroll a:hover,nav.scroll a:focus-visible{border-color:var(--teal);color:var
 
 /* flow */
 .flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin-top:26px}
-.flow div{background:var(--ink);padding:18px 16px;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 50%,100% 100%,14px 100%,0 50%)}
+.flow div{background:var(--card);padding:18px 16px;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 50%,100% 100%,14px 100%,0 50%)}
 .flow div:first-child{clip-path:polygon(14px 0,100% 0,100% 100%,14px 100%,0 50%)}
 .flow svg{color:var(--teal);margin-inline-start:12px}
 .flow b{display:block;margin-top:8px;padding-inline:12px 6px}
-.flow span{display:block;font-size:14px;color:var(--stone);padding-inline:12px 6px}
+.flow span{display:block;font-size:15px;color:var(--stone);padding-inline:12px 6px}
 @media(max-width:760px){.flow{grid-template-columns:minmax(0,1fr)}.flow div,.flow div:first-child{clip-path:none;border-inline-start:3px solid var(--teal)}}
 .steps{counter-reset:s;list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
 .steps li{counter-increment:s;padding-inline-start:46px;position:relative}
 .steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:32px;height:32px;display:grid;place-items:center;border:2px solid var(--teal);color:var(--teal);font-family:"Reem Kufi",sans-serif}
 
 /* channels */
-.ch-head{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start;margin-bottom:26px}
+.ch-head{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start;margin-bottom:36px}
 .ch-head .ico{width:64px;height:64px;display:grid;place-items:center;background:var(--teal);color:var(--ink)}
 .ch-head .ico svg{width:34px;height:34px}
 .ch-head p{max-width:70ch;margin:10px 0 0;color:#d6dedf}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(18px,3vw,36px)}
-.cols h3{margin-bottom:12px;color:var(--teal)}
+.cols h3{margin-bottom:14px;color:var(--teal)}
 ul.plain,ol.plain{margin:0;padding-inline-start:22px}
-.plain li{margin-bottom:6px}
+.plain li{margin-bottom:10px}
 .check{list-style:none;padding:0;margin:0;display:grid;gap:2px}
-.check label{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;align-items:start;padding:9px 0;cursor:pointer;border-bottom:1px solid var(--line)}
+.check label{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;align-items:start;padding:12px 0;cursor:pointer;border-bottom:1px solid var(--line)}
 .check input{appearance:none;width:22px;height:22px;border:2px solid var(--teal);margin:4px 0 0;cursor:pointer;display:grid;place-items:center}
 .check input:checked{background:var(--teal)}
 .check input:checked::after{content:"";width:6px;height:11px;border:solid var(--ink);border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
 .check input:checked+span{color:var(--stone);text-decoration:line-through}
 
-.tpl{background:var(--ink);border:1px solid var(--line);margin-bottom:14px}
-.alt .tpl{background:#252b2c}
+.tpl{background:var(--card);border:1px solid var(--line);margin-bottom:14px}
 .tpl header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-block:8px;padding-inline:14px 8px;border-bottom:1px solid var(--line);flex-wrap:nowrap}
 .tpl header b{font-size:15px}
 .tpl .txt{padding:14px;font-size:17px;line-height:1.85;white-space:pre-line}
 .copy{min-height:36px;padding:0 14px;font:600 14px "IBM Plex Sans Arabic",sans-serif;background:transparent;color:var(--teal);border:1.5px solid var(--teal);cursor:pointer;flex:none}
 .copy.ok{background:var(--teal);color:var(--ink)}
-.note{font-size:14px;color:var(--stone);margin-top:8px}
+.note{font-size:15px;color:var(--stone);margin-top:8px}
 
 .labels{display:flex;flex-wrap:wrap;gap:8px}
 .labels span{padding:6px 12px;border:1.5px solid var(--line);font-size:15px}
@@ -120,7 +132,7 @@ ul.plain,ol.plain{margin:0;padding-inline-start:22px}
 .labels span:nth-child(5),.labels span:nth-child(6){border-color:var(--teal);color:var(--teal)}
 
 .seq{list-style:none;margin:0;padding:0}
-.seq li{display:grid;grid-template-columns:78px minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.seq li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
 .seq b{color:var(--teal);font-family:"Reem Kufi",sans-serif;font-weight:500}
 
 /* pillars */
@@ -128,19 +140,19 @@ ul.plain,ol.plain{margin:0;padding-inline-start:22px}
 .pil .row{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:16px;align-items:center}
 .pil .bar{height:34px;background:var(--line);position:relative}
 .pil .bar i{position:absolute;inset-block:0;inset-inline-start:0;background:var(--teal);display:flex;align-items:center;justify-content:flex-end;padding-inline-end:8px;font-style:normal;font-weight:600;color:var(--ink);font-size:14px}
-.pil small{grid-column:2;color:var(--stone);font-size:14px;margin-top:-6px}
+.pil small{grid-column:2;color:var(--stone);font-size:15px;margin-top:-6px}
 @media(max-width:600px){.pil .row{grid-template-columns:minmax(0,1fr)}.pil small{grid-column:1}}
 
 .week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
-.week div{background:var(--ink);padding:12px 10px;min-height:130px}
+.week div{background:var(--card);padding:12px 10px;min-height:130px}
 .week b{display:block;color:var(--teal);font-size:15px}
-.week span{font-size:14px}
+.week span{font-size:15px;line-height:1.7}
 .week div.soft{background:transparent;border:1px dashed var(--line)}
 @media(max-width:760px){.week{grid-template-columns:minmax(0,1fr)}.week div{min-height:0;display:grid;grid-template-columns:90px minmax(0,1fr)}}
 
 /* plan weeks */
 .weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px}
-.wk{background:var(--ink);padding:18px}
+.wk{background:var(--card);padding:18px}
 .wk .d{color:var(--teal);font-size:14px;font-weight:600}
 .wk h3{margin:4px 0 10px;font-size:19px}
 .wk.cur{outline:2px solid var(--teal)}
@@ -157,19 +169,19 @@ ul.plain,ol.plain{margin:0;padding-inline-start:22px}
 .tl .track i{position:absolute;top:3px;bottom:3px;background:var(--deep);min-width:8px}
 .tl .track i.hot{background:var(--teal)}
 .tl .track em{position:absolute;top:0;bottom:0;width:2px;background:var(--paper)}
-.tl .r span{grid-column:2;font-size:14px;color:var(--stone)}
+.tl .r span{grid-column:2;font-size:15px;color:var(--stone)}
 @media(max-width:600px){.tl .months,.tl .r{grid-template-columns:minmax(0,1fr)}.tl .months div:first-child{display:none}.tl .r span{grid-column:1}}
 
 .kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:4px}
 .kpi div{background:var(--slate);padding:18px}
 .kpi b{display:block;font-family:"Reem Kufi",sans-serif;font-weight:500;font-size:19px;color:var(--teal);margin-bottom:6px}
-.kpi span{font-size:14px;color:var(--stone)}
+.kpi span{font-size:15px;color:var(--stone)}
 
 /* idea pool */
 .pool{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:start}
 @media(max-width:860px){.pool{grid-template-columns:minmax(0,1fr)}}
-form.add{background:var(--ink);padding:20px;display:grid;gap:12px}
-.auth{display:grid;gap:10px;background:var(--ink);padding:16px 20px;margin-bottom:4px;font-size:15px;color:#d6dedf}
+form.add{background:var(--card);padding:20px;display:grid;gap:12px}
+.auth{display:grid;gap:10px;background:var(--card);padding:16px 20px;margin-bottom:4px;font-size:15px;color:#d6dedf}
 .auth .btn{justify-self:start}
 form.add :disabled{opacity:.55;cursor:not-allowed}
 form.add label{display:grid;gap:4px;font-size:14px;color:var(--stone)}
@@ -184,7 +196,7 @@ textarea:focus,select:focus,input:focus{border-color:var(--teal);outline:none}
 @media(max-width:600px){.tools{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.tools input{grid-column:1/-1}}
 .idea .meta span.fmt{border-color:var(--teal);color:var(--teal);font-weight:600}
 #ideas{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.idea{background:var(--ink);padding:14px 16px;display:grid;gap:8px;border-inline-start:3px solid var(--deep)}
+.idea{background:var(--card);padding:16px 18px;display:grid;gap:8px;border-inline-start:3px solid var(--deep)}
 .idea.planned{border-color:var(--teal)}
 .idea.done{border-color:var(--line);opacity:.75}
 .idea.discuss{border-color:var(--paper)}
@@ -202,7 +214,7 @@ textarea:focus,select:focus,input:focus{border-color:var(--teal);outline:none}
 .cm li.none{display:block;background:transparent;color:var(--stone);font-size:14px;padding:0}
 .cmf{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
 .idea p{margin:0;white-space:pre-line;overflow-wrap:anywhere}
-.idea .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:var(--stone)}
+.idea .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;color:var(--stone)}
 .idea .meta span{border:1px solid var(--line);padding:2px 8px}
 .idea .act{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .idea select{width:auto;min-height:40px;padding:6px 10px;font-size:15px}
@@ -232,16 +244,18 @@ footer{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
   <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 1 3.5 10.9V17h-7v-3.1A6 6 0 0 1 12 3z M9 20.5h6"/></symbol>
 </svg>
 
-<section class="band">
+<div class="top">
   <div class="wrap">
-    <header>
-      <div class="logo"><img src="logo.jpg" alt="شعار البناء الحكيم للإسكان"></div>
-      <div><div class="kufi">البناء الحكيم للإسكان</div><small>AL-HAKEEM HOUSING</small></div>
-    </header>
-    <nav class="scroll" aria-label="أقسام الصفحة">
-      <a href="#flow">كيف تعمل القنوات</a><a href="#whatsapp">واتساب</a><a href="#facebook">فيسبوك</a><a href="#opensooq">السوق المفتوح</a><a href="#weeks">أول 7 أسابيع</a><a href="#calendar">التقويم</a><a href="#ideas-pool">بنك الأفكار</a><a href="#kpis">المؤشرات</a><a href="#open">للتأكيد</a>
+    <a class="brand" href="#home"><div class="logo"><img src="logo.jpg" alt="شعار البناء الحكيم للإسكان"></div><div><div class="kufi">البناء الحكيم للإسكان</div><small>AL-HAKEEM HOUSING</small></div></a>
+    <nav class="pages" aria-label="صفحات الخطة">
+      <a href="#home">الرئيسية</a><a href="#flow">كيف تعمل القنوات</a><a href="#whatsapp">واتساب</a><a href="#facebook">فيسبوك</a><a href="#opensooq">السوق المفتوح</a><a href="#weeks">أول 7 أسابيع</a><a href="#calendar">التقويم</a><a href="#ideas-pool">بنك الأفكار</a><a href="#kpis">المؤشرات</a><a href="#open">للتأكيد</a>
     </nav>
+  </div>
+</div>
 
+<main>
+<section class="band" id="home" data-page="home">
+  <div class="wrap">
     <div class="hero">
       <div>
         <div class="lbl">خطة التسويق على فيسبوك والسوق المفتوح وواتساب</div>
@@ -283,14 +297,14 @@ footer{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="band core">
+<section class="band core" data-page="home">
   <div class="wrap">
     <div class="big">بيت ما رح تضطر تصلّح فيه شي</div>
     <p><b>الرسالة الأساسية (مسودة).</b> لا ننشر أي ادعاء بدون شيء على الكاميرا يثبته: الملّاك السابقون والمهندس والموقع هم الدليل.</p>
   </div>
 </section>
 
-<section class="band alt" id="flow">
+<section class="band" id="flow" data-page="flow">
   <div class="wrap">
     <div class="lbl">كيف تعمل القنوات الثلاث معاً</div>
     <h2>لكل قناة مهمة واحدة، وكلها تنتهي على واتساب</h2>
@@ -313,7 +327,7 @@ footer{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="band" id="whatsapp">
+<section class="band" id="whatsapp" data-page="whatsapp">
   <div class="wrap">
     <div class="ch-head"><div class="ico"><svg class="i"><use href="#i-wa"/></svg></div>
       <div><div class="lbl">القناة الأولى · حيث يتم البيع</div><h2>ابدأ بواتساب للأعمال، لأن كل العملاء ينتهون عنده</h2>
@@ -355,7 +369,7 @@ footer{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="band alt" id="facebook">
+<section class="band" id="facebook" data-page="facebook">
   <div class="wrap">
     <div class="ch-head"><div class="ico"><svg class="i"><use href="#i-fb"/></svg></div>
       <div><div class="lbl">القناة الثانية · الوصول والثقة</div><h2>فيسبوك يصل لمن هم فوق الأربعين في عمّان والخليج، طابقاً بطابق</h2>
@@ -398,7 +412,7 @@ footer{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="band" id="opensooq">
+<section class="band" id="opensooq" data-page="opensooq">
   <div class="wrap">
     <div class="ch-head"><div class="ico"><svg class="i"><use href="#i-os"/></svg></div>
       <div><div class="lbl">القناة الثالثة · من يبحث فعلاً</div><h2>على السوق المفتوح، تفوّق بالإثبات والصور، لا بالسعر</h2>
@@ -431,7 +445,7 @@ footer{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="band alt" id="weeks">
+<section class="band" id="weeks" data-page="weeks">
   <div class="wrap">
     <div class="lbl">خطة الإطلاق أسبوعاً بأسبوع</div>
     <h2>سبعة أسابيع من التجهيز إلى الإعلانات، وتنتهي قبل رمضان مباشرة</h2>
@@ -440,7 +454,7 @@ footer{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="band" id="calendar">
+<section class="band" id="calendar" data-page="calendar">
   <div class="wrap">
     <div class="lbl">التقويم، من كانون الأول 2026 إلى آب 2027</div>
     <h2>ابنِ الإثبات حتى الربيع، وبِع للمغتربين في الصيف</h2>
@@ -449,7 +463,7 @@ footer{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="band alt" id="ideas-pool">
+<section class="band" id="ideas-pool" data-page="ideas-pool">
   <div class="wrap">
     <div class="ch-head"><div class="ico"><svg class="i"><use href="#i-bulb"/></svg></div>
       <div><div class="lbl">بنك الأفكار</div><h2>اجمعوا الأفكار هنا، ثم انقلوا الأفضل إلى الخطة</h2>
@@ -481,7 +495,7 @@ footer{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="band" id="kpis">
+<section class="band" id="kpis" data-page="kpis">
   <div class="wrap">
     <div class="lbl">ما الذي نقيسه</div>
     <h2>احسب المبيعات والزيارات أولاً، والإعجابات أخيراً</h2>
@@ -492,7 +506,7 @@ footer{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="band alt" id="open">
+<section class="band" id="open" data-page="open">
   <div class="wrap">
     <div class="lbl">بنود للتأكيد مع المالك</div>
     <h2>أكّدوا هذه البنود قبل أول إعلان</h2>
@@ -510,7 +524,11 @@ footer{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="band">
+</main>
+
+<nav class="band pagerband" aria-label="التنقل بين الصفحات"><div class="wrap pager" id="pager"></div></nav>
+
+<section class="band" style="border-top:1px solid var(--line)">
   <div class="wrap">
     <footer>
       <div class="seal"><img src="seal.jpg" alt="الختم الخطي للبناء الحكيم"></div>
@@ -529,6 +547,28 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const MON = ['كانون الثاني','شباط','آذار','نيسان','أيار','حزيران','تموز','آب','أيلول','تشرين الأول','تشرين الثاني','كانون الأول'];
 const fmt = d => `${d.getDate()} ${MON[d.getMonth()]}`;
+
+/* ---------- pages ---------- */
+const navLinks = [...document.querySelectorAll('nav.pages a')];
+const PAGES = navLinks.map(a => a.hash.slice(1));
+const BASE = document.title;
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  const p = PAGES.includes(h) ? h : 'home', i = PAGES.indexOf(p);
+  document.querySelectorAll('[data-page]').forEach(sec => sec.hidden = sec.dataset.page !== p);
+  navLinks.forEach((a, j) => j === i ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  const prev = navLinks[i - 1], next = navLinks[i + 1];
+  $('pager').innerHTML = (prev ? `<a class="prev" href="${prev.hash}"><small>→ السابق</small><b>${prev.textContent}</b></a>` : '') +
+    (next ? `<a class="next" href="${next.hash}"><small>التالي ←</small><b>${next.textContent}</b></a>` : '');
+  document.title = i ? `${navLinks[i].textContent} · ${BASE}` : BASE;
+  const nav = navLinks[i].parentElement;
+  if (nav.scrollWidth > nav.clientWidth) { const r = navLinks[i].getBoundingClientRect(), n = nav.getBoundingClientRect(); nav.scrollLeft += (r.left + r.width / 2) - (n.left + n.width / 2); }
+  window.scrollTo(0, 0);
+}
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+addEventListener('hashchange', route);
+addEventListener('load', () => requestAnimationFrame(() => window.scrollTo(0, 0)));
+route();
 
 /* ---------- templates ---------- */
 const tpl = (title, text) => `<div class="tpl"><header><b>${title}</b><button class="copy" type="button">نسخ</button></header><div class="txt">${text}</div></div>`;
@@ -592,7 +632,7 @@ try { state = JSON.parse(localStorage.getItem(KEY)) || {}; } catch {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch {} };
 
 const weeks = [
- ['2026-12-20', 'هذا الأسبوع: واتساب أولاً', ['احصل على رقم مخصص لواتساب للأعمال', 'الملف التعريفي والكتالوج ورسالة الترحيب والغياب والردود السريعة', 'تصنيفات المراحل وجدول العملاء', 'أرسل البنود المطلوب تأكيدها (أسفل الصفحة) إلى المالك']],
+ ['2026-12-20', 'هذا الأسبوع: واتساب أولاً', ['احصل على رقم مخصص لواتساب للأعمال', 'الملف التعريفي والكتالوج ورسالة الترحيب والغياب والردود السريعة', 'تصنيفات المراحل وجدول العملاء', 'أرسل البنود المطلوب تأكيدها (صفحة «للتأكيد») إلى المالك']],
  ['2026-12-27', 'الصفحات والموافقات', ['صفحة فيسبوك: زر واتساب، صورة الغلاف، قسم «حول»، عنوان المكتب', 'ربط الصفحة وإنستغرام وواتساب في Meta Business Suite', 'اسأل أي الملّاك السابقين يوافقون على التصوير', 'قائمة بالمستثمرين السابقين للمعاينة الخاصة']],
  ['2027-01-03', 'صوّر الإثبات', ['تصوير الموقع الحالي بالكاميرا والدرون', 'تصوير الشقة النموذجية، أو أكثر شقة مكتملة', 'تصوير أول شهادتين من الملّاك في بيوتهم', 'نشر سجل المشاريع: ألبوم لكل مشروع منذ 2019']],
  ['2027-01-10', 'الظهور حيث يبحث المشترون', ['حساب أعمال على السوق المفتوح وإعلان لكل نوع طابق', 'ملف Google Business للمكتب مع الصور', 'تصوير شهادتين إضافيتين', 'أول فيديو «من داخل الجدران» مع المهندس']],
